@@ -1,0 +1,194 @@
+# txt2vst
+
+Generate VST3/AU instruments from natural language
+
+- Source: https://github.com/fabriziosalmi/txt2vst
+- Site: https://www.txt2vst.com/
+- Language: Python
+- License: MIT
+- Topics: ai, audio, audio-plugins, dsp, generator, music, vst, vst3
+
+### Text to VST in One Command
+
+*Generate VST3/AU instruments from natural language. 2.7B+ unique combinations.*
+
+[**Website**](https://txt2vst.com) · [**HuggingFace Space**](https://huggingface.co/spaces/fabriziosalmi/txt2vst) · [**Dataset**](https://huggingface.co/datasets/fabriziosalmi/txt2vst)
+
+## Quick Start
+
+### Option A: Web (no install)
+
+**[huggingface.co/spaces/fabriziosalmi/txt2vst](https://huggingface.co/spaces/fabriziosalmi/txt2vst)** — describe your plugin, download the project ZIP, build.
+
+### Option B: CLI
+
+```bash
+# Natural language → spec → build
+python3 prompt2spec.py "drum machine with kick snare hats and acid bass, neon theme, punchy mastering" my_plugin.spec.json
+python3 forge.py my_plugin.spec.json output/MyPlugin
+cd output/MyPlugin && cmake -B build && cmake --build build
+# → MyPlugin.vst3 installed to ~/Library/Audio/Plug-Ins/VST3/
+```
+
+### Option C: One-click (from downloaded ZIP)
+
+```bash
+chmod +x build.sh && ./build.sh
+# → Clones engine, generates source, builds, installs. Done.
+```
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A["'acid drum machine'"] --> B["prompt2spec<br/>NLP → JSON"]
+    B --> C["forge.py<br/>JSON → C++"]
+    C --> D["VST3 / AU<br/>plugin"]
+
+    C --> R["Archetype Router"]
+
+    R --> P["PERCUSSIVE (6)"]
+    R --> T["PITCHED (10)"]
+
+    P --> P1["kick — pitch sweep + sub"]
+    P --> P2["snare — body + noise"]
+    P --> P3["hats — ring mod metallic"]
+    P --> P4["tom — pitched body"]
+    P --> P5["perc — FM synthesis"]
+    P --> P6["clap — multi-burst noise"]
+
+    T --> T1["bass_acid — ladder filter"]
+    T --> T2["lead — SVF + PWM"]
+    T --> T3["pad — detuned saws"]
+    T --> T4["pluck — Karplus-Strong"]
+    T --> T5["organ — additive drawbar"]
+    T --> T6["fm_synth — 2-op FM"]
+    T --> T7["noise — filtered noise"]
+    T --> T8["string — ensemble detune"]
+    T --> T9["brass — resonant saw"]
+    T --> T10["sub_bass — sine + harmonics"]
+```
+
+## 16 Voice Archetypes
+
+| Archetype | Engine | Guardrails |
+|-----------|--------|------------|
+| **Kick** | Dual envelope + pitch sweep + sub + HP click + drive | Peak < 1.3, anti-click ramp |
+| **Snare** | Body tone + bandpass noise + snap transient | BP filter clamp ±2.0 |
+| **Hats** | 6-osc ring modulation + noise blend | HP filtered, no mud |
+| **Tom** | Pitched sine + exponential pitch sweep | — |
+| **Perc** | FM carrier/modulator + index envelope | Carrier freq clamped |
+| **Clap** | 4 micro-bursts + diffuse tail + bandpass | Output clamp ±1.5 |
+| **Bass Acid** | PolyBLEP + 4-pole diode ladder + DC blocker | Cutoff < sr×0.45, reso < 0.98 |
+| **Lead** | PolyBLEP pulse/PWM + SVF + portamento | SVF f-coeff < 0.9, tanh output |
+| **Pad** | Detuned saws + sub + LP filter + ADSR | Cutoff clamped, steep decay |
+| **Pluck** | Karplus-Strong physical model + damping | Feedback < 0.990 |
+| **Organ** | Additive drawbar + rotary | Harmonic clamp |
+| **FM Synth** | 2-operator FM + feedback | Index clamped |
+| **Noise** | Filtered noise + color | Resonance limit |
+| **String** | Ensemble detune + LP | Detuned saw clamp |
+| **Brass** | Resonant saw + transient | Attack clamp |
+| **Sub Bass** | Sine + harmonics + drive | Sub level limit |
+
+## 8 FX Processors
+
+| FX | Engine |
+|----|--------|
+| **Delay** | Ping-pong, tempo-sync |
+| **Reverb** | Schroeder reverb + damping |
+| **Chorus** | Stereo LFO modulation |
+| **Compressor** | RMS detector + gain reduction |
+| **Distortion** | Waveshaper + tone control |
+| **Phaser** | All-pass cascade + LFO |
+| **EQ** | 3-band parametric |
+| **Gate** | Noise gate + expander |
+
+## 7 Mastering Presets
+
+Selectable per-plugin mastering chain on the output bus:
+
+| Preset | Character |
+|--------|-----------|
+| **Bypass** | Clean passthrough |
+| **Transparent** | Gentle limiter, wide headroom |
+| **Punch** | Transient emphasis, fast attack |
+| **Wet** | Lush spatial, subtle verb |
+| **Radio** | Lo-fi, band-limited |
+| **Distorted** | Warm saturation, grit |
+| **Wide** | Stereo widening above 300Hz |
+
+## 23 UI Themes
+
+Each generates a unique JUCE `LookAndFeel` — purely CSS-driven, zero DSP impact:
+
+| Category | Themes |
+|----------|--------|
+| **Dark** | midnight, void, obsidian |
+| **Neon** | acid, neon, glow, strobe, matrix |
+| **Warm** | ember, solar, copper, candy |
+| **Cold** | frost, chrome, arctic |
+| **Retro** | vapor, industrial, terminal, hologram |
+| **Bright** | white, cream, blood, lavender |
+
+## Occam Guardrails
+
+Every archetype passes a **6-point quality gate** at default and extreme parameter values:
+
+| # | Guardrail | Threshold | Purpose |
+|---|-----------|-----------|---------|
+| 1 | No NaN | 0 occurrences | Numerical stability |
+| 2 | No Inf | 0 occurrences | Filter stability |
+| 3 | Peak amplitude | < 1.5 | Headroom before clipping |
+| 4 | DC offset | < 0.01 | No speaker damage |
+| 5 | CPU usage | < 5% per voice | Real-time safety |
+| 6 | Deactivation | Must stop | No infinite tails |
+
+```bash
+cd dsplib && clang++ -std=c++17 -O2 -I . -o test_voices tests/test_voices.cpp && ./test_voices
+# → 46/46 passed
+```
+
+## Combinatorial Space
+
+| Metric | Count |
+|--------|-------|
+| Voice archetypes | 16 (6 drum + 10 pitched) |
+| FX processors | 8 |
+| UI themes | 23 |
+| Mastering presets | 7 |
+| **Sonically unique** | **117M+** |
+| **Visually distinct** | **2.7B+** |
+
+## Project Structure
+
+```
+txt2vst/
+├── forge.py              # Main CLI: spec.json → JUCE project
+├── prompt2spec.py        # NLP parser: text → spec.json
+├── app.py                # HuggingFace Space (Gradio)
+├── forge/                # Generator modules
+│   ├── spec.py           # Archetype routing
+│   ├── themes.py         # 23 UI theme definitions
+│   ├── gen_cmake.py      # CMakeLists (FetchContent for JUCE)
+│   ├── gen_core.py       # Bus layout, params, voice bank
+│   ├── gen_audio.py      # Processor, sequencer, transport
+│   └── gen_ui.py         # Editor, StepGrid, ParamPanel
+├── dsplib/               # Production DSP implementations
+│   ├── voices/           # 16 voice archetypes (C++ headers)
+│   ├── fx/               # FX + mastering chain
+│   └── tests/            # 46-test Occam guardrail suite
+├── dataset/              # HuggingFace dataset (10K samples)
+├── site/                 # Astro website (txt2vst.com)
+└── templates/            # Spec examples + JUCE skeleton
+```
+
+## Requirements
+
+- Python 3.10+
+- CMake 3.22+
+- C++17 compiler (Xcode/Clang on macOS, GCC 11+ on Linux)
+- JUCE 8 (auto-fetched by CMake via FetchContent)
+
+**Made by** [fabriziosalmi](https://github.com/fabriziosalmi)
+
+*From text to sound — no friction, no limits.*

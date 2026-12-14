@@ -1,0 +1,62 @@
+# mixi-decks
+
+Drop-in plugins for the Mixi platform
+
+- Source: https://github.com/fabriziosalmi/mixi-decks
+- Site: https://fabriziosalmi.github.io/mixi-decks/
+- Language: TypeScript
+- License: MIT
+- Topics: audio, audio-plugins, rust, typescript, wasm, web-audio
+
+Mixi Decks is a strictly typed library of high-performance drop-in plugins for the Mixi web-based DJ platform. These decks function as standalone modular instruments, generative synthesizers, and esoteric data audiolizers designed to perfectly integrate within the Mixi master mixer and transport architecture.
+
+## Quick Navigation
+
+- Deck Directory
+- Architecture & Integration
+- Architectural Innovations
+
+## Deck Directory
+
+Here is the complete list of available Mixi Decks categorized by domain. Click on any deck name to navigate to its source code.
+
+### I. The Core Synthesis Collection
+| Deck | Description | Architecture |
+|---|---|---|
+| **[Turbo303](https://github.com/fabriziosalmi/mixi/tree/main/src/decks/turbobass)** | Hardware-style TB-303 emulator | Rust / WASM |
+| **[TurboSynth](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboSynth)** | Subtractive poly/mono synthesizer | Rust / WASM |
+| **[TurboFM](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboFM)** | 4-Operator FM synthesizer | Rust / WASM |
+| **[TurboVox](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboVox)** | Synthetic vocal/formant generator | Rust / WASM |
+
+### II. The Generative Ambient Collection
+| Deck | Description | Architecture |
+|---|---|---|
+| **[TurboFire](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboFire)** | Procedural ASMR ambient fire generator | Native WebAudio |
+| **TurboRadio** | Icecast/Shoutcast stream capturer | Native WebAudio |
+| **[TurboCam](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboCam)** | Optical Flow Theremin movement sensor | Computer Vision |
+| **[TurboNews](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboNews)** | Cyberpunk text marquee and RSS scraper | DOM / Fetch |
+
+### III. The Absurd Collection
+| Deck | Description | Architecture |
+|---|---|---|
+| **[TurboBrain](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboBrain)** | Binaural beats psychoacoustic generator | Native WebAudio |
+| **[TurboGeiger](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboGeiger)** | Hardware-free radioactive Geiger counter | Poisson Subroutine |
+| **[TurboWeather](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboWeather)** | Real-time API meteorological audiolizer | Native WebAudio |
+| **[TurboBoid](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboBoid)** | Flocking algorithm (Artificial Life) sequencer | Math / Geometry |
+| **[TurboSonar](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboSonar)** | Deep-water abyssal sonar mapping | Native Convolver |
+
+### IV. The Multi-Domain Avant-Garde Collection
+| Deck | Description | Architecture |
+|---|---|---|
+| **[TurboPulsar](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboPulsar)** | Astrophysical neutron star metronome | Native WebAudio |
+| **[TurboGenome](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboGenome)** | Biological sequence DNA arpeggiator | Markov Chains |
+| **[TurboMorse](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboMorse)** | Cryptography war transmitter | Math / Oscillator |
+| **[TurboFractal](https://github.com/fabriziosalmi/mixi-decks/blob/main/TurboFractal)** | Non-linear Mandelbrot drone generator | Math / Geometry |
+
+## Architecture & Integration
+
+The core philosophy revolves around utilizing optimal processing layers based on synthesis complexity: computational-heavy logic (e.g., frequency-modulation, phase-distortion) runs on Rust-compiled WebAssembly, whereas procedural, atmospheric, and mathematical engines utilize modern native WebAudio `AudioWorklet` nodes to achieve zero external dependencies.
+
+Each Deck is structured to expose a standardized `Engine`, `Bus`, and `Deck` UI component.
+
+[Cut here. The rest is in the README at the source.]

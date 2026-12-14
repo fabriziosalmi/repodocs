@@ -1,0 +1,128 @@
+# fabriziosalmi: public repositories
+
+> One short document per public repository, made from its README, in seven sizes.
+
+- Who maintains them: https://fabriziosalmi.github.io/identity/llms.txt
+- Address of a document: https://fabriziosalmi.github.io/repodocs/<name>/<name>-<size>.md
+- Sizes, in tokens (about 4 bytes each): 128, 256, 512, 1024, 2048, 4096, 8192
+- Machine-readable list, with the size and SHA-256 of every document: https://fabriziosalmi.github.io/repodocs/index.json
+
+The documents are a copy for quick reading. The repository is the source.
+
+## Repositories
+
+- [acestep-mlx](https://fabriziosalmi.github.io/repodocs/acestep-mlx/acestep-mlx-512.md): Native macOS, MLX-first app that turns a sentence into a song, built on ACE-Step 1.5
+- [agssh](https://fabriziosalmi.github.io/repodocs/agssh/agssh-512.md): Air-gapped static-surface hardening (egress/CSP/headers/DNS)
+- [ai-dependency-guard](https://fabriziosalmi.github.io/repodocs/ai-dependency-guard/ai-dependency-guard-512.md): Automatically scans your PRs and commits to ensure no LLM-hallucinated packages enter your dependency tree
+- [ai-hallucination-research](https://fabriziosalmi.github.io/repodocs/ai-hallucination-research/ai-hallucination-research-512.md): Empirical Analysis of AI-Induced Dependency Hallucinations
+- [ai-security](https://fabriziosalmi.github.io/repodocs/ai-security/ai-security-512.md): AI Security - Guida in Italiano
+- [aidlp](https://fabriziosalmi.github.io/repodocs/aidlp/aidlp-512.md): Data Loss Prevention (DLP) for LLM endpoints.
+- [aimp](https://fabriziosalmi.github.io/repodocs/aimp/aimp-512.md): A serverless networking protocol designed for resilient state synchronization between autonomous agents in fragmented, low-bandwidth networks
+- [asn-api](https://fabriziosalmi.github.io/repodocs/asn-api/asn-api-512.md): ASN intelligence system
+- [audiogen](https://fabriziosalmi.github.io/repodocs/audiogen/audiogen-512.md): AI-Powered Sound Generation & Classification.
+- [audiolibri](https://fabriziosalmi.github.io/repodocs/audiolibri/audiolibri-512.md): https://audiolibri.org - Raccolta di audiolibri gratis in Italiano
+- [awesome-compliance-as-code](https://fabriziosalmi.github.io/repodocs/awesome-compliance-as-code/awesome-compliance-as-code-512.md): A curated list of open-source Compliance-as-Code specifications, policy engines, supply-chain verifiers, runtime auditors, and regulatory-to-code mappings.
+- [awesomeness](https://fabriziosalmi.github.io/repodocs/awesomeness/awesomeness-512.md): List of awesome open source projects
+- [b2v](https://fabriziosalmi.github.io/repodocs/b2v/b2v-512.md): Store large files as video streams
+- [blacklists](https://fabriziosalmi.github.io/repodocs/blacklists/blacklists-512.md): Daily updated domains blacklist 🚫
+- [brandkit](https://fabriziosalmi.github.io/repodocs/brandkit/brandkit-512.md): Yet another brand assets generator
+- [brutal-coding-tool](https://fabriziosalmi.github.io/repodocs/brutal-coding-tool/brutal-coding-tool-512.md): Audit your vibecode and make it brutally solid :)
+- [caddy-feeds](https://fabriziosalmi.github.io/repodocs/caddy-feeds/caddy-feeds-512.md): IP blacklist, DNS blacklist and OWASP rules daily updated for caddy-waf
+- [caddy-mib](https://fabriziosalmi.github.io/repodocs/caddy-mib/caddy-mib-512.md): Track and ban client IPs generating repetitive errors on Caddy
+- [caddy-waf](https://fabriziosalmi.github.io/repodocs/caddy-waf/caddy-waf-512.md): Caddy WAF (Regex Rules, IP and DNS filtering, Rate Limiting, GeoIP, Tor, Anomaly Detection)
+- [certmate](https://fabriziosalmi.github.io/repodocs/certmate/certmate-512.md): Self-hosted control plane for TLS certificates, ready for 47-day certificates: issue, renew, discover, inventory and deploy them, and serve ACME for internal names and IPv4 addresses
+- [certmate-agent](https://fabriziosalmi.github.io/repodocs/certmate-agent/certmate-agent-512.md): Documentation assistant for CertMate
+- [certmate-tools](https://fabriziosalmi.github.io/repodocs/certmate-tools/certmate-tools-512.md): Free, privacy-first client-side TLS / certificate / ACME tools — companion to CertMate
+- [certmate-website](https://fabriziosalmi.github.io/repodocs/certmate-website/certmate-website-512.md): CertMate website powered by GitHub pages.
+- [cf-box](https://fabriziosalmi.github.io/repodocs/cf-box/cf-box-512.md): cf-box is a set of Python tools to play with API and multiple Cloudflare accounts.
+- [cloudflare-backup-actions](https://fabriziosalmi.github.io/repodocs/cloudflare-backup-actions/cloudflare-backup-actions-512.md): Cloudflare zones and records backup via Github Actions
+- [code](https://fabriziosalmi.github.io/repodocs/code/code-512.md): FabGPT-Coder (code.fabriziosalmi.com) - deterministic, air-gapped companion to FabGPT-FAQ
+- [csv-anonymizer](https://fabriziosalmi.github.io/repodocs/csv-anonymizer/csv-anonymizer-512.md): CSV fuzzer/anonymizer
+- [def0](https://fabriziosalmi.github.io/repodocs/def0/def0-512.md): Deterministic, fail-closed supply-chain gate for repositories, patches, pull requests and AI coding agents.
+- [DevGPT](https://fabriziosalmi.github.io/repodocs/DevGPT/DevGPT-512.md): Code together, right now! GPT powered code assistant to build project in minutes
+- [dnscontrol-actions](https://fabriziosalmi.github.io/repodocs/dnscontrol-actions/dnscontrol-actions-512.md): Automate DNS updates and rollbacks across multiple providers using DNSControl and GitHub Actions
+- [ethical-ai](https://fabriziosalmi.github.io/repodocs/ethical-ai/ethical-ai-512.md): Automate LLM ethical self-assessments
+- [fabgpt-faq](https://fabriziosalmi.github.io/repodocs/fabgpt-faq/fabgpt-faq-512.md): Risposte tecniche su Cybersecurity, AI & LLM, Proxmox e Cloudflare
+- [fabriziosalmi](https://fabriziosalmi.github.io/repodocs/fabriziosalmi/fabriziosalmi-512.md): my own github profile
+- [fabriziosalmi.github.io](https://fabriziosalmi.github.io/repodocs/fabriziosalmi.github.io/fabriziosalmi.github.io-512.md): Landing page and canonical privacy notice for my GitHub Pages project sites
+- [flareover](https://fabriziosalmi.github.io/repodocs/flareover/flareover-512.md): Deterministic, 0% false-positive engine to migrate your proxied CDN/WAF edge to EU-sovereign self-hosted infrastructure (Caddy · caddy-waf · PowerDNS · CertMate · MinIO). AGPL.
+- [fqdn-model](https://fabriziosalmi.github.io/repodocs/fqdn-model/fqdn-model-512.md): Tiny and fast FQDN classifier to detect malicious domains
+- [freeundergroundtekno](https://fabriziosalmi.github.io/repodocs/freeundergroundtekno/freeundergroundtekno-512.md): Free Underground Tekno Radio since 2008.
+- [git-flare](https://fabriziosalmi.github.io/repodocs/git-flare/git-flare-512.md): Coordination, review and merge for many coding agents on one repository, on Cloudflare Workers, Durable Objects and Artifacts
+- [git-infra](https://fabriziosalmi.github.io/repodocs/git-infra/git-infra-512.md): Registry of where each repo can be tested before a release: CLI, MCP server, HTTP API, VS Code extension
+- [github-social-preview-generator](https://fabriziosalmi.github.io/repodocs/github-social-preview-generator/github-social-preview-generator-512.md): Deterministic, offline social preview images for GitHub repositories. Zero dependencies, no secrets, no network at render time.
+- [glm-ocr-ita](https://fabriziosalmi.github.io/repodocs/glm-ocr-ita/glm-ocr-ita-512.md): GLM-OCR fine-tuned for Italian documents and quantized to 8 bits for MLX on Apple Silicon: Italian +3.7, English +7.1 points, 45% of the size
+- [harvesting-istrusted](https://fabriziosalmi.github.io/repodocs/harvesting-istrusted/harvesting-istrusted-512.md): Security research preprint: empirical evidence that behavioral bot mitigation is bypassable at the browser trust boundary (redacted, vendor-anonymised). CC BY 4.0.
+- [homebrew-agssh](https://fabriziosalmi.github.io/repodocs/homebrew-agssh/homebrew-agssh-512.md): Homebrew tap for agssh (AGSSH-STD-001 conformance runner)
+- [homebrew-certmate](https://fabriziosalmi.github.io/repodocs/homebrew-certmate/homebrew-certmate-512.md): Homebrew tap for certmate-cli — the command-line client for CertMate, self-hosted TLS certificate lifecycle management
+- [homebrew-flareover](https://fabriziosalmi.github.io/repodocs/homebrew-flareover/homebrew-flareover-512.md): Homebrew tap for flareover — deterministic Cloudflare → EU-sovereign migration engine (0% false positives)
+- [homebrew-l0-git](https://fabriziosalmi.github.io/repodocs/homebrew-l0-git/homebrew-l0-git-512.md): Homebrew tap for l0-git
+- [homebrew-proxxx](https://fabriziosalmi.github.io/repodocs/homebrew-proxxx/homebrew-proxxx-512.md): Homebrew tap for proxxx — terminal cockpit for Proxmox VE & PBS
+- [homebrew-proxymate](https://fabriziosalmi.github.io/repodocs/homebrew-proxymate/homebrew-proxymate-512.md): Homebrew tap for Proxymate — install the notarized macOS menu-bar proxy
+- [iamnotacoder](https://fabriziosalmi.github.io/repodocs/iamnotacoder/iamnotacoder-512.md): AI code generation and improvement
+- [identity](https://fabriziosalmi.github.io/repodocs/identity/identity-512.md): One identity graph for every AI tool: local context file + static per-node API
+- [jvc-rebirth](https://fabriziosalmi.github.io/repodocs/jvc-rebirth/jvc-rebirth-512.md): Step-by-step engineering guide and ADB toolkit to optimize 1 GB RAM JVC / Vestel Android TV (MediaTek m5621)
+- [l0-compressor](https://fabriziosalmi.github.io/repodocs/l0-compressor/l0-compressor-512.md): l0-comp compresses any command's output with generic, format-aware filters instead of maintaining a parser per tool.
+- [l0-git](https://fabriziosalmi.github.io/repodocs/l0-git/l0-git-512.md): Deterministic project-hygiene quality gates for the open workspace (cli + MCP + VSCode extension)
+- [l0-graph](https://fabriziosalmi.github.io/repodocs/l0-graph/l0-graph-512.md): Minimal zero-dependency deterministic code and schema knowledge graph (CLI + MCP)
+- [l0-mail](https://fabriziosalmi.github.io/repodocs/l0-mail/l0-mail-512.md): Local Gmail MCP server for macOS that cannot send, delete or trash mail
+- [l0-memory](https://fabriziosalmi.github.io/repodocs/l0-memory/l0-memory-512.md): Minimal long-term memory for AI assistants: Go MCP server + SQLite + VSCode extension
+- [limits](https://fabriziosalmi.github.io/repodocs/limits/limits-512.md): Automated rate limits implementation for web servers
+- [linux](https://fabriziosalmi.github.io/repodocs/linux/linux-512.md): Linux Scripts & Snippets Collection
+- [llm-benchmarks](https://fabriziosalmi.github.io/repodocs/llm-benchmarks/llm-benchmarks-512.md): benchmarking large language models (LLMs) with a focus on their mathematical capabilities
+- [llmproxy](https://fabriziosalmi.github.io/repodocs/llmproxy/llmproxy-512.md): Security-first proxy for Large Language Models
+- [lmget](https://fabriziosalmi.github.io/repodocs/lmget/lmget-512.md): Get open models from their sources, verified.
+- [log0](https://fabriziosalmi.github.io/repodocs/log0/log0-512.md): Single-node, NVMe-first log search engine in Rust. 620k rows/s ingest, 12x compression, sub-ms search, Grafana/OpenObserve/OTLP/MCP, S3 cold tiering.
+- [logos](https://fabriziosalmi.github.io/repodocs/logos/logos-512.md): Dynamic SVG asset generation service built in Go
+- [lws](https://fabriziosalmi.github.io/repodocs/lws/lws-512.md): Unified command line interface for Proxmox, LXC and Docker.
+- [midicam](https://fabriziosalmi.github.io/repodocs/midicam/midicam-512.md): Low-latency macOS webcam-to-CoreMIDI air-hand and ArUco paper controller, native for OldSchoolBox MKII and any MIDI synth or DAW.
+- [mixi](https://fabriziosalmi.github.io/repodocs/mixi/mixi-512.md): Deterministic audio workstation. Browser-native. Zero install. Dual decks, Rust/Wasm DSP, WebGPU visuals, 19 instruments, automixer, beatmatching, 17 skins, MIDI, headphone cue.
+- [mixi-cut](https://fabriziosalmi.github.io/repodocs/mixi-cut/mixi-cut-512.md): Open-source timecode vinyl signal generator for DVS lathe cutting (MIXI-CUT protocol)
+- [mixi-decks](https://fabriziosalmi.github.io/repodocs/mixi-decks/mixi-decks-512.md): Drop-in plugins for the Mixi platform
+- [naso](https://fabriziosalmi.github.io/repodocs/naso/naso-512.md): Self-hosted breach and dark-web exposure monitoring: ingest leaks, correlate identities, triage with a local LLM. Your infrastructure, your data.
+- [navigator](https://fabriziosalmi.github.io/repodocs/navigator/navigator-512.md): The Sentient Interface SDK. Navigate the web with gesture, voice, and predictive AI.
+- [newsgator](https://fabriziosalmi.github.io/repodocs/newsgator/newsgator-512.md): Yet another RSS feed aggregator with LLM powers.
+- [nginx-waf-ai](https://fabriziosalmi.github.io/repodocs/nginx-waf-ai/nginx-waf-ai-512.md): Automatically detect threats and deploy WAF rules using machine learning
+- [nis2-model](https://fabriziosalmi.github.io/repodocs/nis2-model/nis2-model-512.md): NIS2 Compliance Assistant
+- [nis2-public](https://fabriziosalmi.github.io/repodocs/nis2-public/nis2-public-512.md): NIS2 Continuous Posture Management and Remediation Platform
+- [noted](https://fabriziosalmi.github.io/repodocs/noted/noted-512.md): Desktop app for taking notes in Markdown/HTML, with built-in AI, note links (wikilinks), global search, local history, and Git integration
+- [occam-gitignore](https://fabriziosalmi.github.io/repodocs/occam-gitignore/occam-gitignore-512.md): Generate the canonical .gitignore for any repo — deterministic, fast, hash-verifiable.
+- [occam-observer](https://fabriziosalmi.github.io/repodocs/occam-observer/occam-observer-512.md): An Out-of-Band, Event-Driven Git Telemetry Daemon
+- [oldschoolbox](https://fabriziosalmi.github.io/repodocs/oldschoolbox/oldschoolbox-512.md): 8-channel procedural groovebox VST3/AU plugin + standalone (Win, Mac, Linux)
+- [open-bpm](https://fabriziosalmi.github.io/repodocs/open-bpm/open-bpm-512.md): High-accuracy BPM detection
+- [open-video-watermark](https://fabriziosalmi.github.io/repodocs/open-video-watermark/open-video-watermark-512.md): A video watermarking web application
+- [patterns](https://fabriziosalmi.github.io/repodocs/patterns/patterns-512.md): Automated OWASP CRS and Bad Bot Detection for Nginx, Apache, Traefik and HaProxy
+- [pdf-ocr](https://fabriziosalmi.github.io/repodocs/pdf-ocr/pdf-ocr-512.md): Self-hosted Flask web app that OCRs scanned PDFs into DOCX, TXT, Markdown or HTML. Tesseract, EasyOCR, PyOCR or PaddleOCR. Docker image included.
+- [proxmox-cluster-balancer](https://fabriziosalmi.github.io/repodocs/proxmox-cluster-balancer/proxmox-cluster-balancer-512.md): Balance, scale, migrate your LXC fleet across your Proxmox nodes
+- [proxmox-lxc-autoscale](https://fabriziosalmi.github.io/repodocs/proxmox-lxc-autoscale/proxmox-lxc-autoscale-512.md): Automatically scale LXC containers resources on Proxmox hosts
+- [proxmox-lxc-autoscale-ml](https://fabriziosalmi.github.io/repodocs/proxmox-lxc-autoscale-ml/proxmox-lxc-autoscale-ml-512.md): Automatically scale the LXC containers resources on Proxmox hosts with AI
+- [proxmox-vm-autoscale](https://fabriziosalmi.github.io/repodocs/proxmox-vm-autoscale/proxmox-vm-autoscale-512.md): Automatically scale virtual machines resources on Proxmox hosts
+- [proxxx](https://fabriziosalmi.github.io/repodocs/proxxx/proxxx-512.md): Terminal cockpit for Proxmox VE & PBS: Rust TUI + CLI, single static binary, eight-stage commit gate, no agent on the cluster.
+- [proxymate](https://fabriziosalmi.github.io/repodocs/proxymate/proxymate-512.md): macOS menu bar proxy with WAF, privacy, AI agent enforcement, and threat intelligence
+- [qwen3.5-ita-agent-mlx](https://fabriziosalmi.github.io/repodocs/qwen3.5-ita-agent-mlx/qwen3.5-ita-agent-mlx-512.md): Agenti italiani per strumenti MCP addestrati da Qwen3.5 in MLX: ambienti, harness, valutazione e training
+- [rainlogs](https://fabriziosalmi.github.io/repodocs/rainlogs/rainlogs-512.md): Cloudflare log archiving for NIS2-compliant European businesses
+- [repos](https://fabriziosalmi.github.io/repodocs/repos/repos-512.md): My repositories
+- [scanprivacy](https://fabriziosalmi.github.io/repodocs/scanprivacy/scanprivacy-512.md): URL in, findings graph + remediation out. Passive, legit-only EU privacy conformance engine (GDPR / ePrivacy / AI Act).
+- [secure-proxy-manager](https://fabriziosalmi.github.io/repodocs/secure-proxy-manager/secure-proxy-manager-512.md): Secure proxy solution with filtering, real-time monitoring and a modern web UI.
+- [security-audit-cli](https://fabriziosalmi.github.io/repodocs/security-audit-cli/security-audit-cli-512.md): Deterministic 6-phase security audit CLI, MCP server, and VS Code extension (1:1:1 parity, *os.Root confinement, SARIF 2.1.0, GHSA advisories)
+- [seriously-models-verified](https://fabriziosalmi.github.io/repodocs/seriously-models-verified/seriously-models-verified-512.md): Source-verified audit of frontier LLM benchmark reporting (2021-2026): every number is a verbatim quote on a pinned primary source page
+- [silence](https://fabriziosalmi.github.io/repodocs/silence/silence-512.md): Multi-level AI inference with semantic zoom: routes queries through deterministic, tiny-model and LLM tiers by complexity for cost-aware inference
+- [silicondev](https://fabriziosalmi.github.io/repodocs/silicondev/silicondev-512.md): Local LLM fine-tuning and chat for Apple Silicon
+- [slopless](https://fabriziosalmi.github.io/repodocs/slopless/slopless-512.md): Static analysis for AI-slop patterns. Regex, AST and type checks, auto-fix, SARIF output.
+- [small-worlds](https://fabriziosalmi.github.io/repodocs/small-worlds/small-worlds-512.md): Chronologically ordered, prerequisite-linked Italian Q&A dataset engineered to fit every answer inside a single RFC 1035 DNS TXT record (<=255 UTF-8 bytes).
+- [space23](https://fabriziosalmi.github.io/repodocs/space23/space23-512.md): Music-driven vertical shoot-'em-up that runs in your browser. Godot 4 + WebAssembly, deployed to GitHub Pages.
+- [speedmate](https://fabriziosalmi.github.io/repodocs/speedmate/speedmate-512.md): A lightweight, zero-configuration WordPress performance plugin
+- [synapseed](https://fabriziosalmi.github.io/repodocs/synapseed/synapseed-512.md): Pure Rust Semantic AI Middleware
+- [tanstack-compromise-checker](https://fabriziosalmi.github.io/repodocs/tanstack-compromise-checker/tanstack-compromise-checker-512.md): Shell script to detect TanStack npm supply chain attack indicators (CVE-2026-45321 / GHSA-g7cv-rxg3-hmpx)
+- [text2others](https://fabriziosalmi.github.io/repodocs/text2others/text2others-512.md): Air-gapped single-file universal text and binary data converter (66 formats)
+- [txt2vst](https://fabriziosalmi.github.io/repodocs/txt2vst/txt2vst-512.md): Generate VST3/AU instruments from natural language
+- [UglyFeed](https://fabriziosalmi.github.io/repodocs/UglyFeed/UglyFeed-512.md): Retrieve, aggregate, filter, evaluate, rewrite and serve RSS feeds using Large Language Models for fun, research and learning purposes
+- [uglyfeed-cdn](https://fabriziosalmi.github.io/repodocs/uglyfeed-cdn/uglyfeed-cdn-512.md): 🌍 UglyFeed RSS feeds
+- [wafcontrol](https://fabriziosalmi.github.io/repodocs/wafcontrol/wafcontrol-512.md): Cloudflare WAF Settings Automation using GitHub Actions
+- [web-kick](https://fabriziosalmi.github.io/repodocs/web-kick/web-kick-512.md): Automatic Bass Drum Kick Generator
+- [websites-monitor](https://fabriziosalmi.github.io/repodocs/websites-monitor/websites-monitor-512.md): Websites monitoring via GitHub Actions/API (expiration, security, performances, privacy, SEO)
+- [webtek](https://fabriziosalmi.github.io/repodocs/webtek/webtek-512.md): WebTeK: the worldwide streaming teknival ꩜ https://webtek.live
+- [wildbox](https://fabriziosalmi.github.io/repodocs/wildbox/wildbox-512.md): An open-source security platform for the community. Unified SIEM, SOAR, WAF, and more in a single, self-hosted solution.
+- [You-Know-What-AI-Mean](https://fabriziosalmi.github.io/repodocs/You-Know-What-AI-Mean/You-Know-What-AI-Mean-512.md): A practical guide to AI ethics and responsibility built from a real-world incident
+- [zion](https://fabriziosalmi.github.io/repodocs/zion/zion-512.md): High-performance TLS reverse proxy with built-in WAF, written in Rust.
+- [zonecontrol](https://fabriziosalmi.github.io/repodocs/zonecontrol/zonecontrol-512.md): Cloudflare Zones Settings Automation using GitHub Actions
