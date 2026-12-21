@@ -350,27 +350,27 @@
     },
     "1024": {
      "path": "aidlp/aidlp-1024.md",
-     "bytes": 3951,
+     "bytes": 4066,
      "complete": false,
-     "sha256": "09dcd9f7962b2a3cb8a7f9becc61c6beb5b87b6c8a3c23f67d88277541d62dff"
+     "sha256": "ce99b5e79bde75ffdf32bf0a0d82e8810d40f6bbb3d79040d3b341eb75e1de65"
     },
     "2048": {
      "path": "aidlp/aidlp-2048.md",
-     "bytes": 7765,
+     "bytes": 8016,
      "complete": false,
-     "sha256": "6142c79f8c9eb3560b4c3fd8dd98fe329f39b7e290b516ff50a258277010c695"
+     "sha256": "4022aad60b3cd0e358a4a4e93614318fcdf4a5125c3c4ebce53ece6c919abd8d"
     },
     "4096": {
      "path": "aidlp/aidlp-4096.md",
-     "bytes": 10942,
+     "bytes": 11193,
      "complete": true,
-     "sha256": "d076e4b92139e878eed5e837a2751d1eee19523bde9193e0719dcf1fb002d84d"
+     "sha256": "106d5398ff49bcfdbb6e75991b73f120e599f01ba40047d20d230c47b28b26ba"
     },
     "8192": {
      "path": "aidlp/aidlp-8192.md",
-     "bytes": 10942,
+     "bytes": 11193,
      "complete": true,
-     "sha256": "d076e4b92139e878eed5e837a2751d1eee19523bde9193e0719dcf1fb002d84d"
+     "sha256": "106d5398ff49bcfdbb6e75991b73f120e599f01ba40047d20d230c47b28b26ba"
     }
    }
   },
@@ -839,31 +839,31 @@
      "path": "blacklists/blacklists-512.md",
      "bytes": 1853,
      "complete": false,
-     "sha256": "1db9bd532d19ba60a6630e19543e6141deb0ab954287810c9cdadfd95dcfa99f"
+     "sha256": "491782a89fc7bfad7bd68cb13dc2c484c2309a759706bb5e88bfd98c284960c1"
     },
     "1024": {
      "path": "blacklists/blacklists-1024.md",
-     "bytes": 4062,
+     "bytes": 4061,
      "complete": false,
-     "sha256": "3e1a8e71d1aa9d7b1083d62a4b8f90047e0c27fd3fc74814cb42f4ec278cf8c2"
+     "sha256": "37efa8eded6818a2b2e5b684fd04af89704d98e8e1970ba9ec73e14f115548c4"
     },
     "2048": {
      "path": "blacklists/blacklists-2048.md",
-     "bytes": 8002,
+     "bytes": 8001,
      "complete": true,
-     "sha256": "5da740baded614e51910840f7723281f3e8b90b828cefd8323c59096480e568f"
+     "sha256": "4973ee4c9e7f3f27c3f00ee83f449a25d79ea9b9e4a1175acc337fc062312190"
     },
     "4096": {
      "path": "blacklists/blacklists-4096.md",
-     "bytes": 8002,
+     "bytes": 8001,
      "complete": true,
-     "sha256": "5da740baded614e51910840f7723281f3e8b90b828cefd8323c59096480e568f"
+     "sha256": "4973ee4c9e7f3f27c3f00ee83f449a25d79ea9b9e4a1175acc337fc062312190"
     },
     "8192": {
      "path": "blacklists/blacklists-8192.md",
-     "bytes": 8002,
+     "bytes": 8001,
      "complete": true,
-     "sha256": "5da740baded614e51910840f7723281f3e8b90b828cefd8323c59096480e568f"
+     "sha256": "4973ee4c9e7f3f27c3f00ee83f449a25d79ea9b9e4a1175acc337fc062312190"
     }
    }
   },
@@ -1944,8 +1944,71 @@
    }
   },
   {
+   "name": "fab-cli",
+   "description": "One cli, one world.",
+   "url": "https://github.com/fabriziosalmi/fab-cli",
+   "language": "Go",
+   "topics": [
+    "ai-agents",
+    "cli",
+    "command-line",
+    "developer-tools",
+    "devops",
+    "go",
+    "mcp",
+    "mcp-server",
+    "offline",
+    "security"
+   ],
+   "readme": "README.md",
+   "documents": {
+    "128": {
+     "path": "fab-cli/fab-cli-128.md",
+     "bytes": 499,
+     "complete": false,
+     "sha256": "1969584a28938a08595ebbf685dbba50d7964d60f0ea932fbab3ec65f0608ddb"
+    },
+    "256": {
+     "path": "fab-cli/fab-cli-256.md",
+     "bytes": 1006,
+     "complete": false,
+     "sha256": "3ccf8dabf40cfba7f864b9ac0ce9348bd1e9b8320c34cc4e680d261b6db2b2b6"
+    },
+    "512": {
+     "path": "fab-cli/fab-cli-512.md",
+     "bytes": 1882,
+     "complete": false,
+     "sha256": "262b52824a27c40d6d60bbc0c6829ddfa627d7bfc3d6beaf54cc41d63e87325d"
+    },
+    "1024": {
+     "path": "fab-cli/fab-cli-1024.md",
+     "bytes": 4066,
+     "complete": false,
+     "sha256": "b9b0fda3cc64bcf9bb1560534c64cd59e4aba566b625988ac632eb712ce7981f"
+    },
+    "2048": {
+     "path": "fab-cli/fab-cli-2048.md",
+     "bytes": 5992,
+     "complete": false,
+     "sha256": "2b5eda9ad0d2ae9652e5523a06bd713ecb6ccea01492c4a385d61ff52b8c9b3c"
+    },
+    "4096": {
+     "path": "fab-cli/fab-cli-4096.md",
+     "bytes": 13367,
+     "complete": true,
+     "sha256": "afd9725776c78da698aec1242042e64f3a545065be162c7189aefc7e28ec1896"
+    },
+    "8192": {
+     "path": "fab-cli/fab-cli-8192.md",
+     "bytes": 13367,
+     "complete": true,
+     "sha256": "afd9725776c78da698aec1242042e64f3a545065be162c7189aefc7e28ec1896"
+    }
+   }
+  },
+  {
    "name": "fabgpt-faq",
-   "description": "Risposte tecniche su Cybersecurity, AI & LLM, Proxmox e Cloudflare",
+   "description": "Chiedere è lecito, rispondere è cortesia.",
    "url": "https://github.com/fabriziosalmi/fabgpt-faq",
    "language": "HTML",
    "topics": [
@@ -1963,45 +2026,45 @@
    "documents": {
     "128": {
      "path": "fabgpt-faq/fabgpt-faq-128.md",
-     "bytes": 506,
+     "bytes": 509,
      "complete": false,
-     "sha256": "a03be2d719263827ddf150c17729d97f9e718441b3d95d52eb999025cef0ee4d"
+     "sha256": "efc3f8f47a4ebac9c91387fb4853a493f0ec81466121130795597efc19560406"
     },
     "256": {
      "path": "fabgpt-faq/fabgpt-faq-256.md",
-     "bytes": 1016,
+     "bytes": 1009,
      "complete": false,
-     "sha256": "300f377e656a380db7ddaa1e45e4cd48216b7eef5d99b0ceb21736897353283f"
+     "sha256": "27323c2d38d3900ddf4ad32658ffc5708026c28285231b44ffbec8ff9cea9b85"
     },
     "512": {
      "path": "fabgpt-faq/fabgpt-faq-512.md",
-     "bytes": 2011,
+     "bytes": 1988,
      "complete": false,
-     "sha256": "8c00d315ee8cd28af1ce60b83f83b47f082f3b697881a18a19743813d8abeb0d"
+     "sha256": "20de93f9625135b5d492e2dbcdebbe3c3d2ab13a1496bba1db0350ec013315e3"
     },
     "1024": {
      "path": "fabgpt-faq/fabgpt-faq-1024.md",
-     "bytes": 4044,
+     "bytes": 4021,
      "complete": false,
-     "sha256": "6ff24bc89e3f0e0a309625acbf85e41fc76b5ac0469ecfc2b91225ec7cf3f1f9"
+     "sha256": "494fc8832f5a8df61f8b8cf83891cb9680c528395b4b02fadd5db85dfe5007f9"
     },
     "2048": {
      "path": "fabgpt-faq/fabgpt-faq-2048.md",
-     "bytes": 6559,
+     "bytes": 6536,
      "complete": false,
-     "sha256": "5ef0a4e00dded07105a6986bbac5fd0a4eb7b038b657c923653dafec0e9bdea8"
+     "sha256": "fe9229c5dd91535d970ffb3333c475f2ce085452bdf493527eda200e6bcca7a4"
     },
     "4096": {
      "path": "fabgpt-faq/fabgpt-faq-4096.md",
-     "bytes": 15454,
+     "bytes": 15596,
      "complete": true,
-     "sha256": "a35bf3f18d7930155beaa64e0ae019b18f79fd7d04dd6e69072f1d707b4f3325"
+     "sha256": "971d825fae8ace863db01d0f45de16fa181fa8cd9733b5bacec6e1db177e3183"
     },
     "8192": {
      "path": "fabgpt-faq/fabgpt-faq-8192.md",
-     "bytes": 15454,
+     "bytes": 15596,
      "complete": true,
-     "sha256": "a35bf3f18d7930155beaa64e0ae019b18f79fd7d04dd6e69072f1d707b4f3325"
+     "sha256": "971d825fae8ace863db01d0f45de16fa181fa8cd9733b5bacec6e1db177e3183"
     }
    }
   },
@@ -2036,33 +2099,33 @@
     },
     "512": {
      "path": "fabriziosalmi/fabriziosalmi-512.md",
-     "bytes": 1184,
+     "bytes": 1575,
      "complete": true,
-     "sha256": "63a849842bac5f6aded18691fe5039c96bbfea88419c756fd8d551ba416c2119"
+     "sha256": "7f7bbb2e4f4a91d52401b8ff03b33e4a10cca80935b7f015a9f0046b02018a03"
     },
     "1024": {
      "path": "fabriziosalmi/fabriziosalmi-1024.md",
-     "bytes": 1184,
+     "bytes": 1575,
      "complete": true,
-     "sha256": "63a849842bac5f6aded18691fe5039c96bbfea88419c756fd8d551ba416c2119"
+     "sha256": "7f7bbb2e4f4a91d52401b8ff03b33e4a10cca80935b7f015a9f0046b02018a03"
     },
     "2048": {
      "path": "fabriziosalmi/fabriziosalmi-2048.md",
-     "bytes": 1184,
+     "bytes": 1575,
      "complete": true,
-     "sha256": "63a849842bac5f6aded18691fe5039c96bbfea88419c756fd8d551ba416c2119"
+     "sha256": "7f7bbb2e4f4a91d52401b8ff03b33e4a10cca80935b7f015a9f0046b02018a03"
     },
     "4096": {
      "path": "fabriziosalmi/fabriziosalmi-4096.md",
-     "bytes": 1184,
+     "bytes": 1575,
      "complete": true,
-     "sha256": "63a849842bac5f6aded18691fe5039c96bbfea88419c756fd8d551ba416c2119"
+     "sha256": "7f7bbb2e4f4a91d52401b8ff03b33e4a10cca80935b7f015a9f0046b02018a03"
     },
     "8192": {
      "path": "fabriziosalmi/fabriziosalmi-8192.md",
-     "bytes": 1184,
+     "bytes": 1575,
      "complete": true,
-     "sha256": "63a849842bac5f6aded18691fe5039c96bbfea88419c756fd8d551ba416c2119"
+     "sha256": "7f7bbb2e4f4a91d52401b8ff03b33e4a10cca80935b7f015a9f0046b02018a03"
     }
    }
   },
@@ -3082,6 +3145,71 @@
    }
   },
   {
+   "name": "ipvp",
+   "description": "Decentralized dual-stack (IPv4/IPv6 + port) naming and transport protocol with offline AES-256-GCM admission, Ed25519 delegation, Kademlia routing, and mandatory TLS 1.3 / QUIC public-key pinning.",
+   "url": "https://github.com/fabriziosalmi/ipvp",
+   "language": "Go",
+   "topics": [
+    "decentralized",
+    "dht",
+    "dns",
+    "ed25519",
+    "go",
+    "ipv6",
+    "kademlia",
+    "networking",
+    "p2p",
+    "quic",
+    "security",
+    "tls"
+   ],
+   "readme": "README.md",
+   "documents": {
+    "128": {
+     "path": "ipvp/ipvp-128.md",
+     "bytes": 499,
+     "complete": false,
+     "sha256": "aa3a6653ce2735d63987e6b9c1d2c781366f941f7c442e4330c3edf6023fc79c"
+    },
+    "256": {
+     "path": "ipvp/ipvp-256.md",
+     "bytes": 1023,
+     "complete": false,
+     "sha256": "2b5e52bdbbf23e53e7b0bd124e439769896d3485a785ba012861fa30da1e8b5d"
+    },
+    "512": {
+     "path": "ipvp/ipvp-512.md",
+     "bytes": 2044,
+     "complete": false,
+     "sha256": "0826bcad1719d91d98ea382e0da8d7bac0feaf122a034947b12f07a8b8517c0e"
+    },
+    "1024": {
+     "path": "ipvp/ipvp-1024.md",
+     "bytes": 3976,
+     "complete": false,
+     "sha256": "14e238c749a416c23a846ddc3a267c553e07a87e24670978a499cbd67e7bd7cd"
+    },
+    "2048": {
+     "path": "ipvp/ipvp-2048.md",
+     "bytes": 7065,
+     "complete": false,
+     "sha256": "ae9e703c4f3a1378140ff0d2880890b2b40ffe6eeb8c724c16255f4451c1f57b"
+    },
+    "4096": {
+     "path": "ipvp/ipvp-4096.md",
+     "bytes": 16367,
+     "complete": false,
+     "sha256": "4fde3d8f936ee2ea14e226c7edb429123168247990a4c77a03ce07e719e0fd83"
+    },
+    "8192": {
+     "path": "ipvp/ipvp-8192.md",
+     "bytes": 20427,
+     "complete": true,
+     "sha256": "7193add73f84eb39de6ccc57859b67dbb4f285d1d279553601011014400d1b0a"
+    }
+   }
+  },
+  {
    "name": "jvc-rebirth",
    "description": "Step-by-step engineering guide and ADB toolkit to optimize 1 GB RAM JVC / Vestel Android TV (MediaTek m5621)",
    "url": "https://github.com/fabriziosalmi/jvc-rebirth",
@@ -3429,9 +3557,9 @@
     },
     "8192": {
      "path": "l0-memory/l0-memory-8192.md",
-     "bytes": 19547,
+     "bytes": 19553,
      "complete": true,
-     "sha256": "bb4975c7399654ed2c431f4ae744cd6418ca49177bd60d7e2cb04bbf6f126698"
+     "sha256": "cc7acc5745d2d7962653075fb1f8155f7383cd5449aa1bfec85118fb3a50509a"
     }
    }
   },
@@ -3725,21 +3853,21 @@
     },
     "2048": {
      "path": "lmget/lmget-2048.md",
-     "bytes": 8147,
+     "bytes": 8100,
      "complete": false,
-     "sha256": "2f4782782ebaf1ab8ea234607c61249c03fcdf519eb563cb37d1f8f47029f2a5"
+     "sha256": "c17d0e9673bc4ebcaed3b157e0869b0c4a296719563107b83ec9eeb0b13dd980"
     },
     "4096": {
      "path": "lmget/lmget-4096.md",
-     "bytes": 16299,
+     "bytes": 16224,
      "complete": false,
-     "sha256": "fc3f67debe5637038e058dceef7c6f0e515ee6445b0ffbef0e0b1e8a5c732628"
+     "sha256": "3aa21f7672f0be0f8cfc079ec396e4e4974db3a054fa14b7addb0ff0acf7ba39"
     },
     "8192": {
      "path": "lmget/lmget-8192.md",
-     "bytes": 32566,
+     "bytes": 32767,
      "complete": false,
-     "sha256": "f6a75266fdcabb93c0469bfbd82e9d6520df7a9afa001ea239cbae7b90ff303a"
+     "sha256": "68fc7ecefbf2bde1a6cb926a0162bbe304eb707a235536df6ca6cf6c374a760f"
     }
    }
   },
@@ -5681,6 +5809,58 @@
    }
   },
   {
+   "name": "secure-dns-manager",
+   "description": "Secure DNS Manager (rDNS): authoritative and recursive DNS server in Rust with REST, CLI, MCP, and React UI",
+   "url": "https://github.com/fabriziosalmi/secure-dns-manager",
+   "language": "Rust",
+   "topics": [],
+   "readme": "README.md",
+   "documents": {
+    "128": {
+     "path": "secure-dns-manager/secure-dns-manager-128.md",
+     "bytes": 474,
+     "complete": false,
+     "sha256": "f9fc8c60ff1464a05bdb3c81a2cd98820adfcc9a84793ec9212d83f8532fa39d"
+    },
+    "256": {
+     "path": "secure-dns-manager/secure-dns-manager-256.md",
+     "bytes": 957,
+     "complete": false,
+     "sha256": "697a9f897bb1189e98ba709de6169df3f7741d819be7a6279f5d775d1b583047"
+    },
+    "512": {
+     "path": "secure-dns-manager/secure-dns-manager-512.md",
+     "bytes": 1743,
+     "complete": false,
+     "sha256": "c7152665cd0f966f438f53652a93fd15e8b203dfce43d353732f3e620ab5f1d8"
+    },
+    "1024": {
+     "path": "secure-dns-manager/secure-dns-manager-1024.md",
+     "bytes": 3647,
+     "complete": false,
+     "sha256": "a07714a086d4814814a944f18f4ecb529c7076d7e7b6b8693fee497084c8db31"
+    },
+    "2048": {
+     "path": "secure-dns-manager/secure-dns-manager-2048.md",
+     "bytes": 6034,
+     "complete": true,
+     "sha256": "1511fccf23cd6e7f4d3ec86b0e1459b2ffb8a0524167e1bff870fbc97d940614"
+    },
+    "4096": {
+     "path": "secure-dns-manager/secure-dns-manager-4096.md",
+     "bytes": 6034,
+     "complete": true,
+     "sha256": "1511fccf23cd6e7f4d3ec86b0e1459b2ffb8a0524167e1bff870fbc97d940614"
+    },
+    "8192": {
+     "path": "secure-dns-manager/secure-dns-manager-8192.md",
+     "bytes": 6034,
+     "complete": true,
+     "sha256": "1511fccf23cd6e7f4d3ec86b0e1459b2ffb8a0524167e1bff870fbc97d940614"
+    }
+   }
+  },
+  {
    "name": "secure-proxy-manager",
    "description": "Secure proxy solution with filtering, real-time monitoring and a modern web UI.",
    "url": "https://github.com/fabriziosalmi/secure-proxy-manager",
@@ -6519,27 +6699,27 @@
     },
     "1024": {
      "path": "UglyFeed/UglyFeed-1024.md",
-     "bytes": 4067,
+     "bytes": 4090,
      "complete": false,
-     "sha256": "e047529f970ba2041d1b624d5cae26716ef76902a4bbe3549f0daed4b421db39"
+     "sha256": "5f6324763bd68c5c468070dc74a466533b95c28e254130a97803e4f4784f345f"
     },
     "2048": {
      "path": "UglyFeed/UglyFeed-2048.md",
-     "bytes": 7844,
+     "bytes": 7713,
      "complete": false,
-     "sha256": "efb3aef54598b77e78129e205486a30043c1489c8e72200e9998ce802dcd0ea8"
+     "sha256": "ccba04828f01c18f8d9d9b4a438fc892731e5c9580397a568a5d87b4322614e4"
     },
     "4096": {
      "path": "UglyFeed/UglyFeed-4096.md",
-     "bytes": 8874,
+     "bytes": 9414,
      "complete": true,
-     "sha256": "f358296a8d09fd10433701d7f89702a38d1e00cd15ecbc60795687beb3c59e1a"
+     "sha256": "2344d1155336f5855f7169a9e3e42f3511970fda299516473202de9023bede46"
     },
     "8192": {
      "path": "UglyFeed/UglyFeed-8192.md",
-     "bytes": 8874,
+     "bytes": 9414,
      "complete": true,
-     "sha256": "f358296a8d09fd10433701d7f89702a38d1e00cd15ecbc60795687beb3c59e1a"
+     "sha256": "2344d1155336f5855f7169a9e3e42f3511970fda299516473202de9023bede46"
     }
    }
   },

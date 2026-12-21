@@ -58,8 +58,14 @@ UglyFeed is a **simple** application designed to **retrieve**, **aggregate**, **
 To start the UglyFeed app, use the following `docker run` command:
 
 ```bash
-docker run -p 8001:8001 -p 8501:8501 -v /path/to/local/feeds.txt:/app/input/feeds.txt -v /path/to/local/config.yaml:/app/config.yaml fabriziosalmi/uglyfeed:latest
+docker run -p 8001:8001 -p 127.0.0.1:8501:8501 -e UGLYFEED_GUI_PASSWORD=change-me -v /path/to/local/feeds.txt:/app/input/feeds.txt -v /path/to/local/config.yaml:/app/config.yaml fabriziosalmi/uglyfeed:latest
 ```
+
+### Access to the GUI
+
+The GUI asks for a password: it changes the configuration, runs the scripts and holds your API keys. Choose it with `-e UGLYFEED_GUI_PASSWORD=...`. Without it, a random password is printed in the log of the container when the GUI is first opened (`docker logs <container>`).
+
+The commands above publish the GUI on `127.0.0.1` only. To reach it from another machine, put it behind HTTPS (a reverse proxy) and keep the password. Port `8001` serves only the generated feed.
 
 ### Configure the application
 In the **Configuration** page (or by manually editing the `config.yaml` file) you will find all configuration options. You must change at least the source feeds you want to aggregate, the LLM API and model to use to rewrite the aggregated feeds. You can then retrieve the final `uglyfeed.xml` feed in many ways:
@@ -113,11 +119,6 @@ If You like my projects, you may also like these ones:
 - [blacklists](https://github.com/fabriziosalmi/blacklists) Hourly updated domains blacklist 🚫
 - [proxmox-vm-autoscale](https://github.com/fabriziosalmi/proxmox-vm-autoscale) Automatically scale virtual machines resources on Proxmox hosts
 - [proxmox-lxc-autoscale](https://github.com/fabriziosalmi/proxmox-lxc-autoscale) Automatically scale LXC containers resources on Proxmox hosts
-- [DevGPT](https://github.com/fabriziosalmi/DevGPT) Code togheter, right now! GPT powered code assistant to build project in minutes
-- [websites-monitor](https://github.com/fabriziosalmi/websites-monitor) Websites monitoring via GitHub Actions (expiration, security, performances, privacy, SEO)
-- [caddy-mib](https://github.com/fabriziosalmi/caddy-mib) Track and ban client IPs generating repetitive errors on Caddy
-- [zonecontrol](https://github.com/fabriziosalmi/zonecontrol) Cloudflare Zones Settings Automation using GitHub Actions
-- [lws](https://github.com/fabriziosalmi/lws) linux (containers) web services
-- [cf-box](https://github.com/fabriziosalmi/cf-box) cf-box is a set of Python tools to play with API and multiple Cloudflare accounts.
+- [DevGPT](https://github.com/fabriziosalmi/DevGPT) Code togheter, right now!
 
 [Cut here. The rest is in the README at the source.]

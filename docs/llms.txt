@@ -42,7 +42,8 @@ The documents are a copy for quick reading. The repository is the source.
 - [DevGPT](https://fabriziosalmi.github.io/repodocs/DevGPT/DevGPT-512.md): Code together, right now! GPT powered code assistant to build project in minutes
 - [dnscontrol-actions](https://fabriziosalmi.github.io/repodocs/dnscontrol-actions/dnscontrol-actions-512.md): Automate DNS updates and rollbacks across multiple providers using DNSControl and GitHub Actions
 - [ethical-ai](https://fabriziosalmi.github.io/repodocs/ethical-ai/ethical-ai-512.md): Automate LLM ethical self-assessments
-- [fabgpt-faq](https://fabriziosalmi.github.io/repodocs/fabgpt-faq/fabgpt-faq-512.md): Risposte tecniche su Cybersecurity, AI & LLM, Proxmox e Cloudflare
+- [fab-cli](https://fabriziosalmi.github.io/repodocs/fab-cli/fab-cli-512.md): One cli, one world.
+- [fabgpt-faq](https://fabriziosalmi.github.io/repodocs/fabgpt-faq/fabgpt-faq-512.md): Chiedere è lecito, rispondere è cortesia.
 - [fabriziosalmi](https://fabriziosalmi.github.io/repodocs/fabriziosalmi/fabriziosalmi-512.md): my own github profile
 - [fabriziosalmi.github.io](https://fabriziosalmi.github.io/repodocs/fabriziosalmi.github.io/fabriziosalmi.github.io-512.md): Landing page and canonical privacy notice for my GitHub Pages project sites
 - [flareover](https://fabriziosalmi.github.io/repodocs/flareover/flareover-512.md): Deterministic, 0% false-positive engine to migrate your proxied CDN/WAF edge to EU-sovereign self-hosted infrastructure (Caddy · caddy-waf · PowerDNS · CertMate · MinIO). AGPL.
@@ -61,6 +62,7 @@ The documents are a copy for quick reading. The repository is the source.
 - [homebrew-proxymate](https://fabriziosalmi.github.io/repodocs/homebrew-proxymate/homebrew-proxymate-512.md): Homebrew tap for Proxymate — install the notarized macOS menu-bar proxy
 - [iamnotacoder](https://fabriziosalmi.github.io/repodocs/iamnotacoder/iamnotacoder-512.md): AI code generation and improvement
 - [identity](https://fabriziosalmi.github.io/repodocs/identity/identity-512.md): One identity graph for every AI tool: local context file + static per-node API
+- [ipvp](https://fabriziosalmi.github.io/repodocs/ipvp/ipvp-512.md): Decentralized dual-stack (IPv4/IPv6 + port) naming and transport protocol with offline AES-256-GCM admission, Ed25519 delegation, Kademlia routing, and mandatory TLS 1.3 / QUIC public-key pinning.
 - [jvc-rebirth](https://fabriziosalmi.github.io/repodocs/jvc-rebirth/jvc-rebirth-512.md): Step-by-step engineering guide and ADB toolkit to optimize 1 GB RAM JVC / Vestel Android TV (MediaTek m5621)
 - [l0-compressor](https://fabriziosalmi.github.io/repodocs/l0-compressor/l0-compressor-512.md): l0-comp compresses any command's output with generic, format-aware filters instead of maintaining a parser per tool.
 - [l0-git](https://fabriziosalmi.github.io/repodocs/l0-git/l0-git-512.md): Deterministic project-hygiene quality gates for the open workspace (cli + MCP + VSCode extension)
@@ -103,6 +105,7 @@ The documents are a copy for quick reading. The repository is the source.
 - [rainlogs](https://fabriziosalmi.github.io/repodocs/rainlogs/rainlogs-512.md): Cloudflare log archiving for NIS2-compliant European businesses
 - [repos](https://fabriziosalmi.github.io/repodocs/repos/repos-512.md): My repositories
 - [scanprivacy](https://fabriziosalmi.github.io/repodocs/scanprivacy/scanprivacy-512.md): URL in, findings graph + remediation out. Passive, legit-only EU privacy conformance engine (GDPR / ePrivacy / AI Act).
+- [secure-dns-manager](https://fabriziosalmi.github.io/repodocs/secure-dns-manager/secure-dns-manager-512.md): Secure DNS Manager (rDNS): authoritative and recursive DNS server in Rust with REST, CLI, MCP, and React UI
 - [secure-proxy-manager](https://fabriziosalmi.github.io/repodocs/secure-proxy-manager/secure-proxy-manager-512.md): Secure proxy solution with filtering, real-time monitoring and a modern web UI.
 - [security-audit-cli](https://fabriziosalmi.github.io/repodocs/security-audit-cli/security-audit-cli-512.md): Deterministic 6-phase security audit CLI, MCP server, and VS Code extension (1:1:1 parity, *os.Root confinement, SARIF 2.1.0, GHSA advisories)
 - [seriously-models-verified](https://fabriziosalmi.github.io/repodocs/seriously-models-verified/seriously-models-verified-512.md): Source-verified audit of frontier LLM benchmark reporting (2021-2026): every number is a verbatim quote on a pinned primary source page

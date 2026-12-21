@@ -1,6 +1,6 @@
 # fabgpt-faq
 
-Risposte tecniche su Cybersecurity, AI & LLM, Proxmox e Cloudflare
+Chiedere è lecito, rispondere è cortesia.
 
 - Source: https://github.com/fabriziosalmi/fabgpt-faq
 - Site: https://chat.fabriziosalmi.com/
@@ -19,6 +19,6 @@ Part of Fabrizio Salmi's **FabGPT** projects (unrelated to the academic semicond
 
 ## Overview
 
-The root page presents a chat-style interface with free-text input, search-as-you-type suggestions and streamed output, backed by a client-side matcher rather than a
+The root page presents a chat-style interface with free-text input, search-as-you-type suggestions and streamed output, backed by a client-side matcher rather than a language model.
 
 [Cut here. The rest is in the README at the source.]

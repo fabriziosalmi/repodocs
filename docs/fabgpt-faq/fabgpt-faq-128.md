@@ -1,6 +1,6 @@
 # fabgpt-faq
 
-Risposte tecniche su Cybersecurity, AI & LLM, Proxmox e Cloudflare
+Chiedere è lecito, rispondere è cortesia.
 
 - Source: https://github.com/fabriziosalmi/fabgpt-faq
 
@@ -10,6 +10,6 @@ Static, deterministic technical Q&A interface and static site generator with zer
 
 Part of Fabrizio Salmi's **FabGPT** projects (unrelated to the academic semiconductor paper *FabGPT*):
 
-- **FabGPT-FAQ** (`chat.fabriziosalmi.com`): static technical Q&A
+- **FabGPT-FAQ** (`chat.fabriziosalmi.com`): static technical Q&A, guided runbooks, command
 
 [Cut here. The rest is in the README at the source.]

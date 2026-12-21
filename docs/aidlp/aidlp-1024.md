@@ -28,7 +28,7 @@ Replacing static keywords before running NLP corrupts the surrounding context th
 
 Instead, `aidlp` processes every inspectable payload in four deterministic steps:
 
-1. **Deny-list binary filter & JSON AST walk:** Known binary media types (`image/*`, `audio/*`, `video/*`, `font/*`, PDF, archives) are skipped; unknown or omitted content types are inspected. For `application/json`, `aidlp` traverses the parsed tree recursively and redacts string values only. Query strings are inspected as well.
+1. **Deny-list binary filter & JSON AST walk:** A body declared as a binary media type (`image/*`, `audio/*`, `video/*`, `font/*`, PDF, archives) is skipped only when it is not valid UTF-8, so a text body sent under a binary `Content-Type` is still inspected; unknown or omitted content types are inspected. For `application/json`, `aidlp` traverses the parsed tree recursively and redacts string values only. Query strings are inspected as well.
 2. **Pristine dual-pass extraction:** Both FlashText (static rules) and Microsoft Presidio / SpaCy (ML NER) read the exact unmodified string. Within a single request the two passes run sequentially (microseconds for FlashText, milliseconds for ML); across concurrent requests, ML inference runs inside a bounded `asyncio.Queue` worker pool (`ml_workers: 4`, `ml_queue_maxsize: 1000`) guarded by a watchdog that recycles stuck workers.
 3. **O(N log N) span merge:** Extracted spans `(start, end, type)` from both passes are sorted and collapsed into disjoint ranges.
 4. **Single-pass substitution:** Segments between spans are copied and joined once with `dlp.replacement_token` (default `[REDACTED]`). Any unhandled failure or ML timeout fails closed with HTTP `500` and `{"error": {"message": "DLP Policy Violation"}}`.

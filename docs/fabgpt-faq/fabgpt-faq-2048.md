@@ -1,6 +1,6 @@
 # fabgpt-faq
 
-Risposte tecniche su Cybersecurity, AI & LLM, Proxmox e Cloudflare
+Chiedere è lecito, rispondere è cortesia.
 
 - Source: https://github.com/fabriziosalmi/fabgpt-faq
 - Site: https://chat.fabriziosalmi.com/
