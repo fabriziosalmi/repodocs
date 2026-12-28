@@ -110,8 +110,9 @@ vendor is a data change, never code, never a rule.
 
 **It reads the site's own documents.** The engine compares what a site
 *declares* with what it *does*. That gap (`PM-DIS-01`) is the finding an
-authority acts on, and it needs no judgement: either the notice names that
-recipient, or it does not.
+authority looks at. Whether the notice names a recipient can be read off the
+text; whether it covers it with a category, which Art. 13 also allows, is left to
+the reader and said so.
 
 **Findings carry no sentences.** A scan result holds canonical values, catalogue
 keys and parameters. Sentences are assembled at render time, so the same scan
@@ -193,11 +194,11 @@ therefore covered:
   that a visitor arrived, so it is a recipient like any other: the transfer and
   disclosure rules already reach it. Adding them was a data change, not a rule.
 - **Session cookie hygiene**: a session identifier without `HttpOnly` is
-  readable by every third-party script on the page, and a stolen session
-  identifier is a logged-in user with no password involved. Without `Secure`,
+  readable by every script on the page, and if it identifies a signed-in user
+  whoever obtains it can take over the session. The cookie is recognised by name. Without `Secure`,
   one plain-HTTP request discloses it.
 - **Login form posture**: a password field on a page served over plain HTTP, a
-  form posting credentials to a third-party domain, a credential page that can
+  form posting credentials to another domain, a credential page that can
   be framed by another site.
 
 Not covered, deliberately: multi-factor policy, password rules, role models.
@@ -317,9 +318,6 @@ scanprivacy verify-attestation attestation.intoto.json \
 ```
 
 Each link is independently checkable, and none of them requires trusting
-whoever sent you the file:
-
-    the report states an evidence digest
-      → an in-toto statement binds that
+whoever sent
 
 [Cut here. The rest is in the README at the source.]

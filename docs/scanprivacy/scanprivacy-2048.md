@@ -110,8 +110,9 @@ vendor is a data change, never code, never a rule.
 
 **It reads the site's own documents.** The engine compares what a site
 *declares* with what it *does*. That gap (`PM-DIS-01`) is the finding an
-authority acts on, and it needs no judgement: either the notice names that
-recipient, or it does not.
+authority looks at. Whether the notice names a recipient can be read off the
+text; whether it covers it with a category, which Art. 13 also allows, is left to
+the reader and said so.
 
 **Findings carry no sentences.** A scan result holds canonical values, catalogue
 keys and parameters. Sentences are assembled at render time, so the same scan
@@ -155,8 +156,5 @@ touches the page. This one mode does: it refuses the consent the site itself
 offers, reloads, and compares. It is a **separate command producing a separate
 document with a separate declared method**. The standard report does not gain a
 word because this exists, and never claims to cover it.
-
-**Why refusal rather than acceptance.** What happens after "Accept" is roughly
-what everyone expects.
 
 [Cut here. The rest is in the README at the source.]

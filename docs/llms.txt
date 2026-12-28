@@ -57,12 +57,14 @@ The documents are a copy for quick reading. The repository is the source.
 - [homebrew-agssh](https://fabriziosalmi.github.io/repodocs/homebrew-agssh/homebrew-agssh-512.md): Homebrew tap for agssh (AGSSH-STD-001 conformance runner)
 - [homebrew-certmate](https://fabriziosalmi.github.io/repodocs/homebrew-certmate/homebrew-certmate-512.md): Homebrew tap for certmate-cli — the command-line client for CertMate, self-hosted TLS certificate lifecycle management
 - [homebrew-flareover](https://fabriziosalmi.github.io/repodocs/homebrew-flareover/homebrew-flareover-512.md): Homebrew tap for flareover — deterministic Cloudflare → EU-sovereign migration engine (0% false positives)
+- [homebrew-ipvp](https://fabriziosalmi.github.io/repodocs/homebrew-ipvp/homebrew-ipvp-512.md): Homebrew tap for ipvp: decentralized dual-stack naming with Ed25519-pinned TLS 1.3 and QUIC
 - [homebrew-l0-git](https://fabriziosalmi.github.io/repodocs/homebrew-l0-git/homebrew-l0-git-512.md): Homebrew tap for l0-git
 - [homebrew-proxxx](https://fabriziosalmi.github.io/repodocs/homebrew-proxxx/homebrew-proxxx-512.md): Homebrew tap for proxxx — terminal cockpit for Proxmox VE & PBS
 - [homebrew-proxymate](https://fabriziosalmi.github.io/repodocs/homebrew-proxymate/homebrew-proxymate-512.md): Homebrew tap for Proxymate — install the notarized macOS menu-bar proxy
 - [iamnotacoder](https://fabriziosalmi.github.io/repodocs/iamnotacoder/iamnotacoder-512.md): AI code generation and improvement
 - [identity](https://fabriziosalmi.github.io/repodocs/identity/identity-512.md): One identity graph for every AI tool: local context file + static per-node API
 - [ipvp](https://fabriziosalmi.github.io/repodocs/ipvp/ipvp-512.md): Decentralized dual-stack (IPv4/IPv6 + port) naming and transport protocol with offline AES-256-GCM admission, Ed25519 delegation, Kademlia routing, and mandatory TLS 1.3 / QUIC public-key pinning.
+- [ipvp-desktop](https://fabriziosalmi.github.io/repodocs/ipvp-desktop/ipvp-desktop-512.md): macOS menu-bar client for ipvp
 - [jvc-rebirth](https://fabriziosalmi.github.io/repodocs/jvc-rebirth/jvc-rebirth-512.md): Step-by-step engineering guide and ADB toolkit to optimize 1 GB RAM JVC / Vestel Android TV (MediaTek m5621)
 - [l0-compressor](https://fabriziosalmi.github.io/repodocs/l0-compressor/l0-compressor-512.md): l0-comp compresses any command's output with generic, format-aware filters instead of maintaining a parser per tool.
 - [l0-git](https://fabriziosalmi.github.io/repodocs/l0-git/l0-git-512.md): Deterministic project-hygiene quality gates for the open workspace (cli + MCP + VSCode extension)
@@ -77,6 +79,7 @@ The documents are a copy for quick reading. The repository is the source.
 - [log0](https://fabriziosalmi.github.io/repodocs/log0/log0-512.md): Single-node, NVMe-first log search engine in Rust. 620k rows/s ingest, 12x compression, sub-ms search, Grafana/OpenObserve/OTLP/MCP, S3 cold tiering.
 - [logos](https://fabriziosalmi.github.io/repodocs/logos/logos-512.md): Dynamic SVG asset generation service built in Go
 - [lws](https://fabriziosalmi.github.io/repodocs/lws/lws-512.md): Unified command line interface for Proxmox, LXC and Docker.
+- [metalcode](https://fabriziosalmi.github.io/repodocs/metalcode/metalcode-512.md)
 - [midicam](https://fabriziosalmi.github.io/repodocs/midicam/midicam-512.md): Low-latency macOS webcam-to-CoreMIDI air-hand and ArUco paper controller, native for OldSchoolBox MKII and any MIDI synth or DAW.
 - [mixi](https://fabriziosalmi.github.io/repodocs/mixi/mixi-512.md): Deterministic audio workstation. Browser-native. Zero install. Dual decks, Rust/Wasm DSP, WebGPU visuals, 19 instruments, automixer, beatmatching, 17 skins, MIDI, headphone cue.
 - [mixi-cut](https://fabriziosalmi.github.io/repodocs/mixi-cut/mixi-cut-512.md): Open-source timecode vinyl signal generator for DVS lathe cutting (MIXI-CUT protocol)

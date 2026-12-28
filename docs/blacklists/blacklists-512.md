@@ -37,6 +37,6 @@ https://github.com/fabriziosalmi/blacklists/releases/download/latest/blacklist.t
 
 ## Daily Statistics
 
-**Last Updated**: 2026-12-21 01:15 UTC
+**Last Updated**: 2026-12-28 01:11 UTC
 
 [Cut here. The rest is in the README at the source.]

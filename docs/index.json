@@ -839,31 +839,31 @@
      "path": "blacklists/blacklists-512.md",
      "bytes": 1853,
      "complete": false,
-     "sha256": "491782a89fc7bfad7bd68cb13dc2c484c2309a759706bb5e88bfd98c284960c1"
+     "sha256": "9a5799ba764bf80b1fcf928cb22b93c924377d0d1f631acedf71b80ce712081c"
     },
     "1024": {
      "path": "blacklists/blacklists-1024.md",
-     "bytes": 4061,
+     "bytes": 4059,
      "complete": false,
-     "sha256": "37efa8eded6818a2b2e5b684fd04af89704d98e8e1970ba9ec73e14f115548c4"
+     "sha256": "3b844a7f7865f48f9c467ce4c697b314f999bbc1f8e3a6991be892936d9847c8"
     },
     "2048": {
      "path": "blacklists/blacklists-2048.md",
-     "bytes": 8001,
+     "bytes": 7926,
      "complete": true,
-     "sha256": "4973ee4c9e7f3f27c3f00ee83f449a25d79ea9b9e4a1175acc337fc062312190"
+     "sha256": "512a7495124d1646009fa81fb52eabe2ad8b3bc01c10402c17c4cc76e4e84e87"
     },
     "4096": {
      "path": "blacklists/blacklists-4096.md",
-     "bytes": 8001,
+     "bytes": 7926,
      "complete": true,
-     "sha256": "4973ee4c9e7f3f27c3f00ee83f449a25d79ea9b9e4a1175acc337fc062312190"
+     "sha256": "512a7495124d1646009fa81fb52eabe2ad8b3bc01c10402c17c4cc76e4e84e87"
     },
     "8192": {
      "path": "blacklists/blacklists-8192.md",
-     "bytes": 8001,
+     "bytes": 7926,
      "complete": true,
-     "sha256": "4973ee4c9e7f3f27c3f00ee83f449a25d79ea9b9e4a1175acc337fc062312190"
+     "sha256": "512a7495124d1646009fa81fb52eabe2ad8b3bc01c10402c17c4cc76e4e84e87"
     }
    }
   },
@@ -2856,6 +2856,58 @@
    }
   },
   {
+   "name": "homebrew-ipvp",
+   "description": "Homebrew tap for ipvp: decentralized dual-stack naming with Ed25519-pinned TLS 1.3 and QUIC",
+   "url": "https://github.com/fabriziosalmi/homebrew-ipvp",
+   "language": "Ruby",
+   "topics": [],
+   "readme": "README.md",
+   "documents": {
+    "128": {
+     "path": "homebrew-ipvp/homebrew-ipvp-128.md",
+     "bytes": 457,
+     "complete": false,
+     "sha256": "d52556874467e8cdcc07bf6efc96d4587191ddfa32fb841d04df84e65fc1ccdd"
+    },
+    "256": {
+     "path": "homebrew-ipvp/homebrew-ipvp-256.md",
+     "bytes": 1022,
+     "complete": false,
+     "sha256": "57e031af0c753efd1844b033a69e68b714032bba85276240b792b373bed3ce96"
+    },
+    "512": {
+     "path": "homebrew-ipvp/homebrew-ipvp-512.md",
+     "bytes": 1155,
+     "complete": true,
+     "sha256": "1053f9bd02a0005ae916851dc549cf275691eae32894b4f7e0b502daffc04a5b"
+    },
+    "1024": {
+     "path": "homebrew-ipvp/homebrew-ipvp-1024.md",
+     "bytes": 1155,
+     "complete": true,
+     "sha256": "1053f9bd02a0005ae916851dc549cf275691eae32894b4f7e0b502daffc04a5b"
+    },
+    "2048": {
+     "path": "homebrew-ipvp/homebrew-ipvp-2048.md",
+     "bytes": 1155,
+     "complete": true,
+     "sha256": "1053f9bd02a0005ae916851dc549cf275691eae32894b4f7e0b502daffc04a5b"
+    },
+    "4096": {
+     "path": "homebrew-ipvp/homebrew-ipvp-4096.md",
+     "bytes": 1155,
+     "complete": true,
+     "sha256": "1053f9bd02a0005ae916851dc549cf275691eae32894b4f7e0b502daffc04a5b"
+    },
+    "8192": {
+     "path": "homebrew-ipvp/homebrew-ipvp-8192.md",
+     "bytes": 1155,
+     "complete": true,
+     "sha256": "1053f9bd02a0005ae916851dc549cf275691eae32894b4f7e0b502daffc04a5b"
+    }
+   }
+  },
+  {
    "name": "homebrew-l0-git",
    "description": "Homebrew tap for l0-git",
    "url": "https://github.com/fabriziosalmi/homebrew-l0-git",
@@ -3167,45 +3219,97 @@
    "documents": {
     "128": {
      "path": "ipvp/ipvp-128.md",
-     "bytes": 499,
+     "bytes": 500,
      "complete": false,
-     "sha256": "aa3a6653ce2735d63987e6b9c1d2c781366f941f7c442e4330c3edf6023fc79c"
+     "sha256": "d3211c98dfa78fc876e3193fb745286803f2f732be28e97620911e6e128cb68c"
     },
     "256": {
      "path": "ipvp/ipvp-256.md",
-     "bytes": 1023,
+     "bytes": 1020,
      "complete": false,
-     "sha256": "2b5e52bdbbf23e53e7b0bd124e439769896d3485a785ba012861fa30da1e8b5d"
+     "sha256": "f73eff3ff34850ecc4447a4400e99eef48552edabb2703e01df3135ff571566e"
     },
     "512": {
      "path": "ipvp/ipvp-512.md",
-     "bytes": 2044,
+     "bytes": 2039,
      "complete": false,
-     "sha256": "0826bcad1719d91d98ea382e0da8d7bac0feaf122a034947b12f07a8b8517c0e"
+     "sha256": "b0cafe1b57a5a5ff16c6a17a7314278ebcce5e9f79d579ddb2d11c6513b54f57"
     },
     "1024": {
      "path": "ipvp/ipvp-1024.md",
-     "bytes": 3976,
+     "bytes": 2058,
      "complete": false,
-     "sha256": "14e238c749a416c23a846ddc3a267c553e07a87e24670978a499cbd67e7bd7cd"
+     "sha256": "2dfe42eccbd34c712e9ebccddb94d04eec87e61f5bc4ce266a8fb189ed799868"
     },
     "2048": {
      "path": "ipvp/ipvp-2048.md",
-     "bytes": 7065,
+     "bytes": 5758,
      "complete": false,
-     "sha256": "ae9e703c4f3a1378140ff0d2880890b2b40ffe6eeb8c724c16255f4451c1f57b"
+     "sha256": "6cfbc0521da3e8631a009fc3a6b45a45b3f8341090226df6f540ffe8fd4fa20e"
     },
     "4096": {
      "path": "ipvp/ipvp-4096.md",
-     "bytes": 16367,
+     "bytes": 15354,
      "complete": false,
-     "sha256": "4fde3d8f936ee2ea14e226c7edb429123168247990a4c77a03ce07e719e0fd83"
+     "sha256": "ba0607ddf00e92cc136029006febe319e89d52f3a2a5e0b958f6c8bf95199dac"
     },
     "8192": {
      "path": "ipvp/ipvp-8192.md",
-     "bytes": 20427,
+     "bytes": 32398,
+     "complete": false,
+     "sha256": "da83a97bdebdea4f0d0bca4e8cec985a2bb5aac1b651a2e8acde9ee0d8f56795"
+    }
+   }
+  },
+  {
+   "name": "ipvp-desktop",
+   "description": "macOS menu-bar client for ipvp",
+   "url": "https://github.com/fabriziosalmi/ipvp-desktop",
+   "language": "Rust",
+   "topics": [],
+   "readme": "README.md",
+   "documents": {
+    "128": {
+     "path": "ipvp-desktop/ipvp-desktop-128.md",
+     "bytes": 510,
+     "complete": false,
+     "sha256": "fbae50e712777f519402185eddd74fb5191d1c2dfeddf197df3c408c2fc03d0c"
+    },
+    "256": {
+     "path": "ipvp-desktop/ipvp-desktop-256.md",
+     "bytes": 927,
+     "complete": false,
+     "sha256": "64fc4f272063f59005ce68d668067804346ef1bffd1ed6b2fd1be64a7349fd9d"
+    },
+    "512": {
+     "path": "ipvp-desktop/ipvp-desktop-512.md",
+     "bytes": 1999,
+     "complete": false,
+     "sha256": "42575c80f2fd09a87d4d3dde31dbe7cee69c7076952fd78e09aab451715aed2a"
+    },
+    "1024": {
+     "path": "ipvp-desktop/ipvp-desktop-1024.md",
+     "bytes": 4019,
+     "complete": false,
+     "sha256": "80aefb16b886169e1ad50c496f4a84c7af0697451c2c000c8a4c9d1cce03ddd5"
+    },
+    "2048": {
+     "path": "ipvp-desktop/ipvp-desktop-2048.md",
+     "bytes": 7722,
+     "complete": false,
+     "sha256": "428c2aded1681e475051a794eabe9ed83f4b5034172066ed08e27df56e77002e"
+    },
+    "4096": {
+     "path": "ipvp-desktop/ipvp-desktop-4096.md",
+     "bytes": 13990,
      "complete": true,
-     "sha256": "7193add73f84eb39de6ccc57859b67dbb4f285d1d279553601011014400d1b0a"
+     "sha256": "10a1166548a486047e1e0d102bd22fd5e3fe7ee9352f973fde61b2d15f8d139d"
+    },
+    "8192": {
+     "path": "ipvp-desktop/ipvp-desktop-8192.md",
+     "bytes": 13990,
+     "complete": true,
+     "sha256": "10a1166548a486047e1e0d102bd22fd5e3fe7ee9352f973fde61b2d15f8d139d"
     }
    }
   },
@@ -3896,45 +4000,45 @@
    "documents": {
     "128": {
      "path": "log0/log0-128.md",
-     "bytes": 470,
+     "bytes": 487,
      "complete": false,
-     "sha256": "5418074f5e36f6cea3b138659b4fa94297034fef38a95b2d8b55408011b630e1"
+     "sha256": "f62fd74eaf9ac5faf0808e162ee97e8b6b3e1c2c671e4cc6dd4e9f93b7611b77"
     },
     "256": {
      "path": "log0/log0-256.md",
-     "bytes": 1020,
+     "bytes": 1013,
      "complete": false,
-     "sha256": "9222f24b7b7c2a6fb416d6a479aad22b345024cc669d33e79d1860417e67ecb0"
+     "sha256": "bffce3d7fe5c3f100966341dbc610f3d0b5bf70ea0a825e476106c1dbd1d58f0"
     },
     "512": {
      "path": "log0/log0-512.md",
-     "bytes": 2012,
+     "bytes": 1915,
      "complete": false,
-     "sha256": "e238dc977d088e716c2dc1d7cb68312d222d4c1a46f3c610972b8fb2fd5d20ba"
+     "sha256": "d29ebdf4eadd47ddf0871bb0d8d5b5d6978e02b0666217a5f2f2c78d10665291"
     },
     "1024": {
      "path": "log0/log0-1024.md",
-     "bytes": 3904,
+     "bytes": 4083,
      "complete": false,
-     "sha256": "3b5aed30cbcac2cbdfab1c8388e1b25c2aca6c5c397a4609fe638d595da16349"
+     "sha256": "e770c0b2d06c242bc8525444e0288bf627089c9ca98fb27fa6dc06a7cff4662a"
     },
     "2048": {
      "path": "log0/log0-2048.md",
-     "bytes": 7824,
+     "bytes": 8136,
      "complete": false,
-     "sha256": "515cce05b9988bc0f097eb467585b32f50e3788633133130b8eafa16c9b46dfb"
+     "sha256": "e4f44fc23bed253bc654f4f0f60c5068f612fdef2e7a062caf936ed4ecaac9c8"
     },
     "4096": {
      "path": "log0/log0-4096.md",
-     "bytes": 10745,
+     "bytes": 15438,
      "complete": true,
-     "sha256": "9152b1a6022dd1f98f51784ad4242eb54ad358339dc6ba73763e829efa6a8a22"
+     "sha256": "692b2c83469fb8b0a42a2c0504732018e7a559af7374df5b69103b8670e9a352"
     },
     "8192": {
      "path": "log0/log0-8192.md",
-     "bytes": 10745,
+     "bytes": 15438,
      "complete": true,
-     "sha256": "9152b1a6022dd1f98f51784ad4242eb54ad358339dc6ba73763e829efa6a8a22"
+     "sha256": "692b2c83469fb8b0a42a2c0504732018e7a559af7374df5b69103b8670e9a352"
     }
    }
   },
@@ -4059,6 +4163,58 @@
      "bytes": 18376,
      "complete": true,
      "sha256": "ae0d934dd398be77998b47d195939f13e65b8573aa7bcb38ac6fbc8c8a764b0b"
+    }
+   }
+  },
+  {
+   "name": "metalcode",
+   "description": "",
+   "url": "https://github.com/fabriziosalmi/metalcode",
+   "language": "Rust",
+   "topics": [],
+   "readme": "README.md",
+   "documents": {
+    "128": {
+     "path": "metalcode/metalcode-128.md",
+     "bytes": 474,
+     "complete": false,
+     "sha256": "28018de57bfd2c431dd1a9f0da5276f22fddf37a38d8beb3adcc6ca13403a1cb"
+    },
+    "256": {
+     "path": "metalcode/metalcode-256.md",
+     "bytes": 949,
+     "complete": false,
+     "sha256": "11812a85b3c00618760259cad77ac59851436e83ea9885a115bc63d59f48bea2"
+    },
+    "512": {
+     "path": "metalcode/metalcode-512.md",
+     "bytes": 1936,
+     "complete": false,
+     "sha256": "53fd061b37eaef1ecb0e7764c3057ce6e75da4a98fc58dbcab9460179039635a"
+    },
+    "1024": {
+     "path": "metalcode/metalcode-1024.md",
+     "bytes": 4090,
+     "complete": false,
+     "sha256": "51d002d2b03cd27d8ad2469d0bbab295c37df715c94caf6c18de0f43eb8f2b71"
+    },
+    "2048": {
+     "path": "metalcode/metalcode-2048.md",
+     "bytes": 8188,
+     "complete": false,
+     "sha256": "fb7b1abd3c139b4bbf8117487384576dbfd3ca19fdf80781ef048d1844e5081c"
+    },
+    "4096": {
+     "path": "metalcode/metalcode-4096.md",
+     "bytes": 11417,
+     "complete": true,
+     "sha256": "0ed08f8c71aa2ff330822df12bf43e67de06143adf7f8f97f2b2c950ff53aebc"
+    },
+    "8192": {
+     "path": "metalcode/metalcode-8192.md",
+     "bytes": 11417,
+     "complete": true,
+     "sha256": "0ed08f8c71aa2ff330822df12bf43e67de06143adf7f8f97f2b2c950ff53aebc"
     }
    }
   },
@@ -5097,19 +5253,19 @@
      "path": "patterns/patterns-2048.md",
      "bytes": 8167,
      "complete": false,
-     "sha256": "04b2b02dc11fbc407d976902c899fcecae3efcb9fcfcf46100c181508a1cb50a"
+     "sha256": "5badeff9746217863f811f8882b48cf31a93693d61e6acee5ed40831b79598e1"
     },
     "4096": {
      "path": "patterns/patterns-4096.md",
      "bytes": 15680,
      "complete": false,
-     "sha256": "555cc031b7cd552ab06b0f1dcaf0be5bee63f5a90054e96bc346e7f7b5a2cb2b"
+     "sha256": "2b70b603a9200a289f36ceb7c3ada3e8990167456a3132df07826cdaf772b924"
     },
     "8192": {
      "path": "patterns/patterns-8192.md",
      "bytes": 22796,
      "complete": true,
-     "sha256": "db13106d395ec24fc2d8d58fb7163612d7db44e9be46a8b4c2c56d84e3cccf1e"
+     "sha256": "64b94848e476ddc3379f0c894451014c1355248b270ea7af733f48e92ec54dd1"
     }
    }
   },
@@ -5790,21 +5946,21 @@
     },
     "2048": {
      "path": "scanprivacy/scanprivacy-2048.md",
-     "bytes": 8152,
+     "bytes": 8130,
      "complete": false,
-     "sha256": "1a93ff921abd148702e7ebee0145288f163bec1d58d872388ecf4982320f7946"
+     "sha256": "928b0a639de545a0a354a46354a1366afd0eb3d8f44361a18df5809afbb86f64"
     },
     "4096": {
      "path": "scanprivacy/scanprivacy-4096.md",
-     "bytes": 16377,
+     "bytes": 16381,
      "complete": false,
-     "sha256": "dcf7a2aac3f0b7d6914830a3f0d24e47769975b528e01dae96c11c9efd823fd7"
+     "sha256": "2c9c72fea61060d2bcaa1b507263d38b57ba5b639d9a81159832c0ce8e28657f"
     },
     "8192": {
      "path": "scanprivacy/scanprivacy-8192.md",
-     "bytes": 28236,
+     "bytes": 28609,
      "complete": true,
-     "sha256": "0c465374e675f602585025d9288e24cca94e38fb83d78405fc9e8718eda6848f"
+     "sha256": "9494eed17382a52481fb56173a2c0f098e0b634e639f6ce2e7ae4b4c461865cf"
     }
    }
   },
@@ -5836,27 +5992,27 @@
     },
     "1024": {
      "path": "secure-dns-manager/secure-dns-manager-1024.md",
-     "bytes": 3647,
+     "bytes": 3753,
      "complete": false,
-     "sha256": "a07714a086d4814814a944f18f4ecb529c7076d7e7b6b8693fee497084c8db31"
+     "sha256": "ff319a6f7ef9fdd978f8141d4adedf4040b50bd6cb93464b0d04dffb861e0c1e"
     },
     "2048": {
      "path": "secure-dns-manager/secure-dns-manager-2048.md",
-     "bytes": 6034,
+     "bytes": 6140,
      "complete": true,
-     "sha256": "1511fccf23cd6e7f4d3ec86b0e1459b2ffb8a0524167e1bff870fbc97d940614"
+     "sha256": "88504adbcdcf84abf8504a7b7ca6e1753ccd17cbeb5a777cb9b983f080140308"
     },
     "4096": {
      "path": "secure-dns-manager/secure-dns-manager-4096.md",
-     "bytes": 6034,
+     "bytes": 6140,
      "complete": true,
-     "sha256": "1511fccf23cd6e7f4d3ec86b0e1459b2ffb8a0524167e1bff870fbc97d940614"
+     "sha256": "88504adbcdcf84abf8504a7b7ca6e1753ccd17cbeb5a777cb9b983f080140308"
     },
     "8192": {
      "path": "secure-dns-manager/secure-dns-manager-8192.md",
-     "bytes": 6034,
+     "bytes": 6140,
      "complete": true,
-     "sha256": "1511fccf23cd6e7f4d3ec86b0e1459b2ffb8a0524167e1bff870fbc97d940614"
+     "sha256": "88504adbcdcf84abf8504a7b7ca6e1753ccd17cbeb5a777cb9b983f080140308"
     }
    }
   },

@@ -37,16 +37,16 @@ https://github.com/fabriziosalmi/blacklists/releases/download/latest/blacklist.t
 
 ## Daily Statistics
 
-**Last Updated**: 2026-12-21 01:15 UTC
+**Last Updated**: 2026-12-28 01:11 UTC
 
 | Metric | Value |
 |--------|-------|
-| **Total Domains** | **4,863,146** |
-| **Whitelisted** | 2,065 |
-| **Sources** | 39 |
-| **Daily Change** | +39,746 (+0.82%) |
-| **Weekly Change** | +120,741 (+2.55%) |
-| **Monthly Change** | -976,186 (-16.72%) |
+| **Total Domains** | **4,904,907** |
+| **Whitelisted** | 2,066 |
+| **Sources** | 38 |
+| **Daily Change** | +4,960 (+0.10%) |
+| **Weekly Change** | +41,761 (+0.86%) |
+| **Monthly Change** | -735,177 (-13.03%) |
 
 *Statistics are automatically updated daily at midnight UTC*
 
@@ -89,7 +89,6 @@ Upstream sources currently aggregated:
 [The-Big-List-of-Hacked-Malware-Web-Sites](https://github.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites) ·
 [ThioJoe/YT-Spam-Lists](https://github.com/ThioJoe/YT-Spam-Lists) ·
 [Ultimate.Hosts.Blacklist](https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist) ·
-[What-Zit-Tooya/Ad-Block](https://github.com/What-Zit-Tooya/Ad-Block) ·
 [badmojr/1Hosts](https://github.com/badmojr/1Hosts) ·
 [bigdargon/hostsVN](https://github.com/bigdargon/hostsVN) ·
 [dmachard/blocklist-domains](https://github.com/dmachard/blocklist-domains) ·
